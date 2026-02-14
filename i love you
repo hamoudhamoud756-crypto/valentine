@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine's Card for Renad</title>
+<style>
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffe6e6;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    flex-direction: column;
+  }
+  h1 {
+    color: #ff4d6d;
+  }
+  button {
+    padding: 15px 30px;
+    margin: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s;
+  }
+  #yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+  }
+  #noBtn {
+    background-color: #aaa;
+    color: white;
+    position: absolute;
+  }
+</style>
+</head>
+<body>
+<h1>Renad, will you be my valentine for the rest of your life?</h1>
+<button id="yesBtn" onclick="yesClicked()">Yes ❤️</button>
+<button id="noBtn">No 😢</button>
+
+<script>
+  const noBtn = document.getElementById('noBtn');
+
+  noBtn.addEventListener('mousemove', () => {
+    const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+    const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+    noBtn.style.left = x + 'px';
+    noBtn.style.top = y + 'px';
+  });
+
+  function yesClicked() {
+    alert("Yay! ❤️ Renad said Yes!");
+    document.body.style.background = "#ffb3b3";
+  }
+</script>
+</body>
+</html>
